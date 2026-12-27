@@ -1,0 +1,11 @@
+.github
+.venv
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+DS_Store
+.vscode_lsp_terminal_prompt_tracker/
+.idea/
+.vscode/
